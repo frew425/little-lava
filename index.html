@@ -845,7 +845,7 @@ const ALL=SETS.flatMap(s=>s[1]);
 function buildLines(){
   const L={},NUM=['zero','one','two','three','four','five','six','seven','eight'],cap=s=>s[0].toUpperCase()+s.slice(1);
   L.pull='Pull the pin!';L.lever='Pull the lever!';L.hungry='The baby dragon is hungry! Give him the cookie!';
-  L.ow='Ow!';L.eww='Pee-yew!';L.no='Hmm, try another spot.';L.together="Let's count together!";L.spell="Let's spell it!";L.nagN='Tap the number!';
+  L.ow='Ow! Hot lava!';L.eww='Eww! Sticky!';L.no='Hmm, try another spot.';L.together="Let's count together!";L.spell="Let's spell it!";L.nagN='Tap the number!';
   for(let n=1;n<=8;n++){L['c'+n]=cap(NUM[n])+'!';L['n'+n]=cap(NUM[n])+'.';if(n<6){L['red'+n]=cap(NUM[n])+' red!';L['blue'+n]=cap(NUM[n])+' blue!'}}
   for(const c of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'){L['L'+c]=c+'!';L['that'+c]=`That one is the letter ${c}. Let's look!`;L['here'+c]=`Here is the letter ${c}!`}
   for(const w in WORDS)L['w'+w]=WORDS[w]+'!';
